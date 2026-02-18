@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.global_movil.ui.fragments.HomeFragment"
+        android:label="Catálogo de Arte"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_addEditArtworkFragment"
+            app:destination="@id/addEditArtworkFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_addEditMaterialFragment"
+            app:destination="@id/addEditMaterialFragment" />
+    </fragment>
+
+    <!-- These destinations are hosted by the ViewPager within HomeFragment -->
+    <fragment
+        android:id="@+id/artworksFragment"
+        android:name="com.example.global_movil.ui.fragments.ArtworksFragment" />
+
+    <fragment
+        android:id="@+id/materialsFragment"
+        android:name="com.example.global_movil.ui.fragments.MaterialsFragment" />
+
+    <fragment
+        android:id="@+id/addEditArtworkFragment"
+        android:name="com.example.global_movil.ui.fragments.AddEditArtworkFragment"
+        android:label="{title}"
+        tools:layout="@layout/fragment_add_edit_artwork">
+        <argument
+            android:name="artworkId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+        <argument
+            android:name="title"
+            app:argType="string"
+            android:defaultValue="Añadir Obra" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditMaterialFragment"
+        android:name="com.example.global_movil.ui.fragments.AddEditMaterialFragment"
+        android:label="{title}"
+        tools:layout="@layout/fragment_add_edit_material">
+        <argument
+            android:name="materialId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+        <argument
+            android:name="title"
+            app:argType="string"
+            android:defaultValue="Añadir Material" />
+    </fragment>
+
+</navigation>

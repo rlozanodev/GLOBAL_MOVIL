@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">GLOBAL_MOVIL</string>
+    <string name="add_artwork">Añadir obra de arte</string>
+    <string name="add_material">Añadir material</string>
+
+    <string-array name="art_techniques">
+        <item>Óleo</item>
+        <item>Acrílico</item>
+        <item>Acuarela</item>
+        <item>Gouache</item>
+        <item>Tinta</item>
+        <item>Pastel</item>
+        <item>Carboncillo</item>
+        <item>Grafito</item>
+        <item>Técnica Mixta</item>
+    </string-array>
+</resources>
